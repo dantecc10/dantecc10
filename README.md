@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Dante&fontSize=50&fontAlign=50&color=0:0e75b6,100:073763" width="100%" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Dante&fontSize=50&fontAlign=50&color=0:0e75b6,100:00d861" width="100%" alt="banner" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Dante</h1>
@@ -57,7 +57,7 @@
 
 <p align="center">
   <img align="center" src="https://github-readme-stats.shion.dev/api?username=dantecc10&show_icons=true&locale=en&theme=github_dark" alt="dantecc10" />
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dantecc10&" alt="dantecc10" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dantecc10&background=0A0F0D&border=00D861&stroke=00D861&ring=00D861&fire=FF6A00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=ABE484&sideLabels=ABE484&dates=94A3B8" alt="dantecc10" />
 </p>
 
 <p align="center">
@@ -77,6 +77,42 @@
   <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dantecc10&theme=github_dark&utcOffset=8" alt="productive-time" /></a>
 </p>
 
+<!-- GitStats Studio · Merko: la tarjeta de streak de arriba es global (11,993 desde 2021); la de aquí abajo cubre los últimos 12 meses -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-studio.vercel.app/api/profile-stats?username=dantecc10&theme=merko&size=small&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-studio.vercel.app/api/profile-stats?username=dantecc10&theme=default&size=small&animation=true" />
+    <img align="center" src="https://github-stats-studio.vercel.app/api/profile-stats?username=dantecc10&theme=merko&size=small&animation=true" alt="GitHub profile stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-studio.vercel.app/api/streak?username=dantecc10&theme=merko&size=small&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-studio.vercel.app/api/streak?username=dantecc10&theme=default&size=small&animation=true" />
+    <img align="center" src="https://github-stats-studio.vercel.app/api/streak?username=dantecc10&theme=merko&size=small&animation=true" alt="Recent contribution streak" />
+  </picture>
+</p>
+<p align="center"><sub>Segunda tarjeta: últimos 12 meses · La tarjeta de streak superior es global desde 2021</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-studio.vercel.app/api/languages?username=dantecc10&theme=merko&size=small&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-studio.vercel.app/api/languages?username=dantecc10&theme=default&size=small&animation=true" />
+    <img align="center" src="https://github-stats-studio.vercel.app/api/languages?username=dantecc10&theme=merko&size=small&animation=true" alt="Most used languages" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-studio.vercel.app/api/activity?username=dantecc10&theme=merko&size=small&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-studio.vercel.app/api/activity?username=dantecc10&theme=default&size=small&animation=true" />
+    <img align="center" src="https://github-stats-studio.vercel.app/api/activity?username=dantecc10&theme=merko&size=small&animation=true" alt="Weekly commit activity" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-studio.vercel.app/api/badges?username=dantecc10&theme=merko&size=small&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-studio.vercel.app/api/badges?username=dantecc10&theme=default&size=small&animation=true" />
+    <img align="center" src="https://github-stats-studio.vercel.app/api/badges?username=dantecc10&theme=merko&size=small&animation=true" alt="GitHub achievement badges" />
+  </picture>
+</p>
+
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="random-quote" />
 </p>
@@ -86,5 +122,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:073763,100:0e75b6&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00d861,100:0e75b6&section=footer" width="100%" alt="footer" />
 </p>
